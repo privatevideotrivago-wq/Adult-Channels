@@ -5,7 +5,5 @@ https://emisja.btb.j00r.us/iptv/session/1/live.m3u8
 https://emisja.btb.j00r.us/iptv/session/2/live.m3u8
 #EXTINF:-1 tvg-id="BTBInfo.pl@SD",BTB Info (1080p)
 https://emisja2.btb.j00r.us/iptv/session/4/live.m3u8
-#EXTINF:-1 tvg-id="BTBMusic.pl@SD",BTB Music (1080p)
-https://panel.btb.j00r.us/memfs/ebaffae6-0086-49d7-843d-57f2c561de86.m3u8
 #EXTINF:-1 tvg-id="BTB3.pl@HD",BTB 3 (1080p)
 https://emisja3.btb.j00r.us/iptv/session/3/live.m3u8
