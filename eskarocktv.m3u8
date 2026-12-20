@@ -6,8 +6,8 @@
 #EXT-X-KEY:METHOD=SAMPLE-AES,KEYFORMAT="com.apple.streamingkeydelivery",KEYFORMATVERSIONS="1",URI="skd://skd”
 
 #EXTINF:4,
-http://46.149.222.219:18002/eskarocktv
+http://edge01.cdn.omxx.net/live/pl/pl/unit/eska_rock_tv/index.m3u8
 #EXTINF:4,
-http://46.149.222.219:18002/eskarocktv
+http://edge01.cdn.omxx.net/live/pl/pl/unit/eska_rock_tv/index.m3u8
 #EXTINF:4,
-http://46.149.222.219:18002/eskarocktv
+http://edge01.cdn.omxx.net/live/pl/pl/unit/eska_rock_tv/index.m3u8
