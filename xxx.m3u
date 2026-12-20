@@ -1,0 +1,31 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="HustlerHD.nl@SD",Hustler HD 
+http://185.63.254.139:8000/play/adult-hustler-hd/index.m3u8
+#EXTINF:-1 tvg-id="BlueHustler.nl@SD",Blue Hustler
+http://185.63.254.139:8000/play/adult-blue-hustler/index.m3u8
+#EXTINF:-1 tvg-id="HustlerTVEurope.nl@SD",Hustler TV Europe
+http://5.57.74.130/Hustler/index.m3u8
+#EXTINF:-1 tvg-id="PrivateTV.nl@SD",Private TV
+http://185.63.254.139:8000/play/adult-private-tv/index.m3u8
+#EXTINF:-1 tvg-id="DorcelTV.nl@SD",Dorcel TV
+http://185.63.254.139:8000/play/adult-dorcel-tv/index.m3u8
+#EXTINF:-1 tvg-id="DorcelXXX.nl@SD",Dorcel XXX
+http://88.212.7.11/live/test_dorcel_xxx_hevc/playlist.m3u8
+#EXTINF:-1 tvg-id="EroX.nl@HD",EroX
+http://185.63.254.139:8000/play/adult-erox-hd/index.m3u8
+#EXTINF:-1 tvg-id="EroXXX.nl@HD",EroXXX
+http://185.63.254.139:8000/play/adult-eroxxx-hd/index.m3u8
+#EXTINF:-1 tvg-id="RedlightHD.nl@SD",Redlight HD
+http://neorcqds.top:8080/681763831304382/53ca6d19044a/73886
+#EXTINF:-1 tvg-id="VividRedHD.us@SD",Vivid Red HD
+http://185.63.254.139:8000/play/adult-vivid-red/index.m3u8
+#EXTINF:-1 tvg-id="VividTVEurope.uk@SD",Vivid TV Europe
+http://233d3515.kazmazpaz.ru/iptv/YDFRWUQHUKMN2V/6264/manifest.m3u8
+#EXTINF:-1 tvg-id="BrazzersTVEurope.us",Brazzers TV Europe
+http://88.212.7.11/live/test_brazzers_hd_hevc/playlist.m3u8
+
+
+
+
+
+
