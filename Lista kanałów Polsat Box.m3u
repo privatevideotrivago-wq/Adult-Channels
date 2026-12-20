@@ -312,33 +312,586 @@ http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/1594397
 http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3242
 #EXTINF:-1 tvg-id="tvpuls2.pl" tvg-name="Puls 2 HD" tvg-logo="http://logo.ottcst.info/PULS2.png" group-title="PL| OGOLNE",Puls 2 HD
 http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3280
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+#EXTINF:-1 tvg-id="nowatv.pl" tvg-name="Nowa TV" tvg-logo="http://logo.ottcst.info/NOWATV.png" group-title="PL| OGOLNE",Nowa TV
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3235
+#EXTINF:-1 tvg-id="polsatdoku.pl" tvg-name="Polsat Doku HD" tvg-logo="http://logo.ottcst.info/POLSATDOKUHD.png" group-title="PL| DOKUMENTALNE",Polsat Doku HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3211
+#EXTINF:-1 tvg-id="natgeopeople.pl" tvg-name="Nat Geo People HD" tvg-logo="http://logo.ottcst.info/NATGEOPEOPLE.png" group-title="PL| DOKUMENTALNE",Nat Geo People HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3220
+#EXTINF:-1 tvg-id="DTX" tvg-name=DTX HD" tvg-logo="http://logo.ottcst.info/DTX.png" group-title="PL| OGOLNE",DTX HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3287
+#EXTINF:-1 tvg-id="bbcbrit.pl" tvg-name="BBC Brit HD" tvg-logo="http://logo.ottcst.info/BBCBRIT.png" group-title="PL| OGOLNE",BBC Brit HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3275
+#EXTINF:-1 tvg-id="bbcearth.pl" tvg-name="BBC Earth HD" tvg-logo="http://logo.ottcst.info/BBCEARTH.png" group-title="PL| DOKUMENTALNE",BBC Earth HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3213
+#EXTINF:-1 tvg-id="animalplanet.pl" tvg-name="Animal Planet HD" tvg-logo="http://logo.ottcst.info/ANIMALPLANET.png" group-title="PL| DOKUMENTALNE",Animal Planet HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3219
+#EXTINF:-1 tvg-id="polsatviasatnature.pl" tvg-name="Polsat Viasat Nature HD" tvg-logo="http://logo.ottcst.info/POLSATVIASATNATURE.png" group-title="PL| DOKUMENTALNE",Polsat Viasat Nature HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3199
+#EXTINF:-1 tvg-id="polsat2.pl" tvg-name="Polsat 2 HD" tvg-logo="http://logo.ottcst.info/POLSAT2.png" group-title="PL| OGOLNE",Polsat 2 HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3344
+#EXTINF:-1 tvg-id="polsatplay.pl" tvg-name="Polsat Play HD" tvg-logo="http://logo.ottcst.info/POLSATPLAY.png" group-title="PL| OGOLNE",Polsat Play HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3244
+#EXTINF:-1 tvg-id="polsatcafe.pl" tvg-name="Polsat Cafe HD" tvg-logo="http://logo.ottcst.info/POLSATCAFE.png" group-title="PL| OGOLNE",Polsat Cafe HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3245
+#EXTINF:-1 tvg-id="polsatgames.pl" tvg-name="Polsat Games HD" tvg-logo="http://logo.ottcst.info/POLSATGAMES.png" group-title="PL| DZIECI",Polsat Games HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3257
+#EXTINF:-1 tvg-id="davincilearning.pl" tvg-name="Da Vinci" tvg-logo="http://logo.ottcst.info/DAVINCILEARNING.png" group-title="EU| POLSKA VIPʳᵃʷ",Da Vinci
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/1594350
+#EXTINF:-1 tvg-id="nicktoons.pl" tvg-name="Nicktoons HD" tvg-logo="http://logo.ottcst.info/NICKTOONS.png" group-title="PL| DZIECI",Nicktoons HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3261
+#EXTINF:-1 tvg-id="disneychannel.pl" tvg-name="Disney Channel HD" tvg-logo="http://logo.ottcst.info/DISNEYCH.png" group-title="PL| DZIECI",Disney Channel HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3264
+#EXTINF:-1 tvg-id="cartoonnetwork.pl" tvg-name="Cartoon Network HD" tvg-logo="http://logo.ottcst.info/CARTOONNETWORK.png" group-title="PL| DZIECI",Cartoon Network HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3267
+#EXTINF:-1 tvg-id="polsatmusic.pl" tvg-name="Polsat Music HD" tvg-logo="http://logo.ottcst.info/POLSATMUSICHD.png" group-title="PL| MUZYKA",Polsat Music HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3225
+#EXTINF:-1 tvg-id="4funkids.pl" tvg-name="4Fun Kids" tvg-logo="http://logo.ottcst.info/4FUNKIDS.png" group-title="EU| POLSKA VIPʳᵃʷ",4Fun Kids
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/1594341
+#EXTINF:-1 tvg-id="starstv.pl" tvg-name="STARS.TV" tvg-logo="http://logo.ottcst.info/STARSTV.png" group-title="PL| MUZYKA",STARS.TV
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3227
+#EXTINF:-1 tvg-id="mtvpolska.pl" tvg-name="MTV Polska HD" tvg-logo="http://logo.ottcst.info/MTVPOLSKAHD.png" group-title="PL| MUZYKA",MTV Polska HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3250
+#EXTINF:-1 tvg-id="eskatvextra.pl" tvg-name="Eska TV HD" tvg-logo="http://logo.ottcst.info/ESKATV.png" group-title="PL| MUZYKA",Eska TV HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3159
+#EXTINF:-1 tvg-id="polotv.pl" tvg-name="Polo TV" tvg-logo="http://logo.ottcst.info/POLOTV.png" group-title="PL| MUZYKA",Polo TV
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3243
+#EXTINF:-1 tvg-id="discopolomusic.pl" tvg-name="Disco Polo Music" tvg-logo="http://logo.ottcst.info/DISCOPOLOMUSIC.png" group-title="PL| MUZYKA",Disco Polo Music
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3206
+#EXTINF:-1 tvg-id="Kino Polska Muzyka" tvg-name="Kino Polska Muzyka" tvg-logo="http://logo.ottcst.info/KINOPOLSKAMUZYKA.png" group-title="PL| MUZYKA",Kino Polska Muzyka
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3251
+#EXTINF:-1 tvg-id="4funtv.pl" tvg-name="4Fun.TV" tvg-logo="http://logo.ottcst.info/4FUNTV.png" group-title="EU| POLSKA VIPʳᵃʷ",4Fun.TV
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/1594343
+#EXTINF:-1 tvg-id="4fundance.pl" tvg-name="4Fun Dance" tvg-logo="http://logo.ottcst.info/4FUNDANCE.png" group-title="EU| POLSKA VIPʳᵃʷ",4Fun Dance
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/1594342
+#EXTINF:-1 tvg-id="4funkids.pl" tvg-name="4Fun Kids" tvg-logo="http://logo.ottcst.info/4FUNKIDS.png" group-title="EU| POLSKA VIPʳᵃʷ",4Fun Kids
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/1594341
+#EXTINF:-1 tvg-id="starstv.pl" tvg-name="STARS.TV" tvg-logo="http://logo.ottcst.info/STARSTV.png" group-title="PL| MUZYKA",STARS.TV
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3227
+#EXTINF:-1 tvg-id="polsatmusic.pl" tvg-name="Polsat Music HD" tvg-logo="http://logo.ottcst.info/POLSATMUSICHD.png" group-title="PL| MUZYKA",Polsat Music HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3225
+#EXTINF:-1 tvg-id="voxmusic.pl" tvg-name="VOX Music TV HD" tvg-logo="http://logo.ottcst.info/VOXMUSICTV.png" group-title="PL| MUZYKA",VOX Music TV HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3224
+#EXTINF:-1 tvg-id="eskatvextra.pl" tvg-name="Eska TV Extra HD" tvg-logo="http://logo.ottcst.info/ESKATVEXTRA.png" group-title="PL| MUZYKA",Eska TV Extra HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3222
+#EXTINF:-1 tvg-id="Eska Rock TV" tvg-name="Eska Rock HD" tvg-logo="http://logo.ottcst.info/ESKAROCKTV.png" group-title="PL| MUZYKA",Eska Rock HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3223
+#EXTINF:-1 tvg-id="Polsat X" tvg-name="Polsat X HD" tvg-logo="" group-title="PL| OGOLNE",Polsat X HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/1593307
+#EXTINF:-1 tvg-id="" tvg-name="Arte HD" tvg-logo="https://docdog.top/logo/countries/germany/new/ARTE_HD.png" group-title="DE | DEUTSCHLAND",Arte HD
+http://neorcqds.top:8080/681763831304382/53ca6d19044a/61086
+#EXTINF:-1 tvg-id="tele5.pl" tvg-name="TELE5" tvg-logo="http://logo.ottcst.info/TELE5.png" group-title="PL| OGOLNE",TELE5
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3348
+#EXTINF:-1 tvg-id="polonia1.pl" tvg-name="P1" tvg-logo="http://logo.ottcst.info/POLONIA1.png" group-title="PL| OGOLNE",P1
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3346
+#EXTINF:-1 tvg-id="novela.pl" tvg-name="Novela TV" tvg-logo="http://logo.ottcst.info/NOVELATV.png" group-title="PL| OGOLNE",Novela TV
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3240
+#EXTINF:-1 tvg-id="waterplanet.pl" tvg-name="Water Planet" tvg-logo="http://logo.ottcst.info/WATERPLANET.png" group-title="PL| DOKUMENTALNE",Water Planet
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3201
+#EXTINF:-1 tvg-id="wPolsce.pl" tvg-name="wPolsce24" tvg-logo="http://logo.ottcst.info/WPOLSCEPL.png" group-title="EU| POLSKA VIPʳᵃʷ",wPolsce24
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/1594386
+#EXTINF:-1 tvg-id="tvc.pl" tvg-name="TVC" tvg-logo="http://logo.ottcst.info/TVC.png" group-title="EU| POLSKA VIPʳᵃʷ",TVC
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/1594425
+#EXTINF:-1 tvg-id="mango.pl" tvg-name="Mango" tvg-logo="https://www.mango.pl/img/logo-1736844694.webp" group-title="EU| POLSKA VIPʳᵃʷ",Mango
+https://lb2-e3-22.pluscdn.pl/ch/1580235/3496/hls/a149fc4b/masterlist.m3u8
+#EXTINF:-1 tvg-id="tvokazje.pl" tvg-name="TV Okazje" tvg-logo="https://docdog.top/logo/countries/poland/" group-title="PL| OGOLNE",TV Okazje
+http://neorcqds.top:8080/681763831304382/53ca6d19044a/60951
+#EXTINF:-1 tvg-id="polsat.pl" tvg-name="Polsat HD" tvg-logo="http://logo.ottcst.info/POLSAT.png" group-title="PL| OGOLNE",Polsat HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3345
+#EXTINF:-1 tvg-id="tv4.pl" tvg-name="TV4 HD" tvg-logo="http://logo.ottcst.info/TV4HD.png" group-title="PL| OGOLNE",TV4 HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3349
+#EXTINF:-1 tvg-id="polsatnews.pl" tvg-name="Polsat News HD" tvg-logo="http://logo.ottcst.info/POLSATNEWSHD.png" group-title="EU| POLSKA VIPʳᵃʷ",Polsat News HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3164
+#EXTINF:-1 tvg-id="polsatnews2.pl" tvg-name="Polsat News 2 HD" tvg-logo="http://logo.ottcst.info/POLSATNEWS2.png" group-title="PL| INFORMACJA",Polsat News 2 HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3163
+#EXTINF:-1 tvg-id="wydarzenia24.pl" tvg-name="Wydarzenia 24 HD" tvg-logo="" group-title="EU| POLSKA VIPʳᵃʷ",Wydarzenia 24 HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/1594470
+#EXTINF:-1 tvg-id="polsatsport1.pl" tvg-name="Polsat Sport 1" tvg-logo="http://logo.ottcst.info/POLSATSPORTHD.png" group-title="PL| SPORT",Polsat Sport 1
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3185
+#EXTINF:-1 tvg-id="polsatsport2.pl" tvg-name="Polsat Sport 2" tvg-logo="http://logo.ottcst.info/POLSATSPORTEXTRAHD.png" group-title="PL| SPORT",Polsat Sport 2
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3195
+#EXTINF:-1 tvg-id="polsatsport3.pl" tvg-name="Polsat Sport 3" tvg-logo="http://logo.ottcst.info/POLSATSPORTNEWS.png" group-title="PL| SPORT",Polsat Sport 3
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3168
+#EXTINF:-1 tvg-id="polsatsportfight.pl" tvg-name="Polsat Sport Fight HD" tvg-logo="http://logo.ottcst.info/POLSATSPORTIGHTHD.png" group-title="PL| SPORT",Polsat Sport Fight HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3194
+#EXTINF:-1 tvg-id="polsatgames.pl" tvg-name="Polsat Games HD" tvg-logo="http://logo.ottcst.info/POLSATGAMES.png" group-title="PL| DZIECI",Polsat Games HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3257
+#EXTINF:-1 tvg-id="polsatsportpremium1.pl" tvg-name="Polsat Sport Premium 1" tvg-logo="http://logo.ottcst.info/POLSATSPORTPREM1.png" group-title="PL| SPORT",Polsat Sport Premium 1
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3183
+#EXTINF:-1 tvg-id="polsatsportpremium2.pl" tvg-name="Polsat Sport Premium 2" tvg-logo="http://logo.ottcst.info/POLSATSPORTPREM2.png" group-title="PL| SPORT",Polsat Sport Premium 2
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3182
+#EXTINF:-1 tvg-id="polsatsportpremium3ppv.pl" tvg-name="Polsat Sport Extra 1" tvg-logo="http://logo.ottcst.info/POLSATSPORTPREM3.png" group-title="PL| SPORT",Polsat Sport Extra 1
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3181
+#EXTINF:-1 tvg-id="polsatsportpremium4ppv.pl" tvg-name="Polsat Sport Extra 2" tvg-logo="http://logo.ottcst.info/POLSATSPORTPREM3.png" group-title="PL| SPORT",Polsat Sport Extra 2
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3180
+#EXTINF:-1 tvg-id="polsatsportpremium5ppv.pl" tvg-name="Polsat Sport Extra 3" tvg-logo="http://logo.ottcst.info/POLSATSPORTPREM5.png" group-title="PL| SPORT",Polsat Sport Extra 3
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3179
+#EXTINF:-1 tvg-id="Polsat Sport Premium 6" tvg-name="Polsat Sport Extra 4" tvg-logo="http://logo.ottcst.info/POLSATSPORTPREM6.png" group-title="PL| SPORT",Polsat Sport Extra 4
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3178
+#EXTINF:-1 tvg-id="Eleven Sports 1" tvg-name="Eleven Sports 1" tvg-logo="https://docdog.top/logo/countries/poland/ELEVEN_SPORTS_1.png" group-title="PL | SPORT",Eleven Sports 1
+http://neorcqds.top:8080/681763831304382/53ca6d19044a/10152
+#EXTINF:-1 tvg-id="elevensports2.pl" tvg-name="Eleven Sports 2" tvg-logo="http://logo.ottcst.info/ELEVENSPORTS2.png" group-title="PL| ELEVEN ONLINE",Eleven Sports 2
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3176
+#EXTINF:-1 tvg-id="elevensports3.pl" tvg-name="Eleven Sports 3" tvg-logo="http://logo.ottcst.info/ELEVENSPORTS3.png" group-title="PL| ELEVEN ONLINE",Eleven Sports 3
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3175
+#EXTINF:-1 tvg-id="elevensportsports4.pl" tvg-name="Eleven Sports 4" tvg-logo="http://logo.ottcst.info/ELEVENSPORTS4.png" group-title="PL| ELEVEN ONLINE",Eleven Sports 4
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3174
+#EXTINF:-1 tvg-id="elevensports1.pl" tvg-name="Eleven Sports 1 4K" tvg-logo="http://logo.ottcst.info/ELEVENSPORTS.png" group-title="PL| ELEVEN ONLINE",Eleven Sports 1 4K
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3177
+#EXTINF:-1 tvg-id="Polsat Film 2" tvg-name="Polsat Film 2 HD" tvg-logo="" group-title="EU| POLSKA VIPʳᵃʷ",Polsat Film 2 HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/1594466
+#EXTINF:-1 tvg-id="polsatfilm.pl" tvg-name="|PL| Polsat Film HD" tvg-logo="http://logo.ottcst.info/POLSATFILMHD.png" group-title="PL| OGOLNE",|PL| Polsat Film HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3230
+#EXTINF:-1 tvg-id="polsatseriale.pl" tvg-name="Polsat Seriale HD" tvg-logo="http://logo.ottcst.info/POLSATSERIALE.png" group-title="PL| OGOLNE",Polsat Seriale HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3300
+#EXTINF:-1 tvg-id="polsat2.pl" tvg-name="Polsat 2 HD" tvg-logo="http://logo.ottcst.info/POLSAT2.png" group-title="PL| OGOLNE",Polsat 2 HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3344
+#EXTINF:-1 tvg-id="cipolsat.pl" tvg-name="CI Polsat HD" tvg-logo="http://logo.ottcst.info/CIPOLSATHD.png" group-title="PL| DOKUMENTALNE",CI Polsat HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3217
+#EXTINF:-1 tvg-id="comedycentral.pl" tvg-name="Polsat Comedy Central Extra" tvg-logo="http://logo.ottcst.info/COMEDYCENTRALEXTRA.png" group-title="PL| FILMOWE",Polsat Comedy Central Extra
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/280183
+#EXTINF:-1 tvg-id="jimjam.pl" tvg-name="Polsat Jim Jam" tvg-logo="http://logo.ottcst.info/JIMJAM.png" group-title="PL| DZIECI",Polsat Jim Jam
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3269
+#EXTINF:-1 tvg-id="Polsat News Polityka" tvg-name="Polsat News Polityka HD" tvg-logo="" group-title="EU| POLSKA VIPʳᵃʷ",Polsat News Polityka HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/1594469
+#EXTINF:-1 tvg-id="Polsat X" tvg-name="Polsat X HD" tvg-logo="" group-title="PL| OGOLNE",Polsat X HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/1593307
+#EXTINF:-1 tvg-id="polsatdoku.pl" tvg-name="Polsat Doku HD" tvg-logo="http://logo.ottcst.info/POLSATDOKUHD.png" group-title="PL| DOKUMENTALNE",Polsat Doku HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3211
+#EXTINF:-1 tvg-id="polsatcafe.pl" tvg-name="Polsat Cafe HD" tvg-logo="http://logo.ottcst.info/POLSATCAFE.png" group-title="PL| OGOLNE",Polsat Cafe HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3245
+#EXTINF:-1 tvg-id="polsatplay.pl" tvg-name="Polsat Play HD" tvg-logo="http://logo.ottcst.info/POLSATPLAY.png" group-title="PL| OGOLNE",Polsat Play HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3244
+#EXTINF:-1 tvg-id="polsatrodzina.pl" tvg-name="Polsat Rodzina HD" tvg-logo="http://logo.ottcst.info/POLSATRODZINA.png" group-title="PL| OGOLNE",Polsat Rodzina HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3336
+#EXTINF:-1 tvg-id="polsatviasathist.pl" tvg-name="Polsat Viasat History HD" tvg-logo="http://logo.ottcst.info/POLSATVIASATHISTORY.png" group-title="PL| DOKUMENTALNE",Polsat Viasat History HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3200
+#EXTINF:-1 tvg-id="polsatviasatexpl.pl" tvg-name="Polsat Viasat Explore HD" tvg-logo="http://logo.ottcst.info/POLSATVIASATEXPLORE.png" group-title="PL| DOKUMENTALNE",Polsat Viasat Explore HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3203
+#EXTINF:-1 tvg-id="polsatviasatnature.pl" tvg-name="Polsat Viasat Nature HD" tvg-logo="http://logo.ottcst.info/POLSATVIASATNATURE.png" group-title="PL| DOKUMENTALNE",Polsat Viasat Nature HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3199
+#EXTINF:-1 tvg-id="fokustv.pl" tvg-name="Fokus TV HD" tvg-logo="http://logo.ottcst.info/FOKUSTV.png" group-title="PL| OGOLNE",Fokus TV HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3285
+#EXTINF:-1 tvg-id="Polsat Reality" tvg-name="Polsat Reality HD" tvg-logo="" group-title="PL| OGOLNE",Polsat Reality HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/1593306
+#EXTINF:-1 tvg-id="polsatmusic.pl" tvg-name="Polsat Music HD" tvg-logo="http://logo.ottcst.info/POLSATMUSICHD.png" group-title="PL| MUZYKA",Polsat Music HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3225
+#EXTINF:-1 tvg-id="discopolomusic.pl" tvg-name="Disco Polo Music" tvg-logo="http://logo.ottcst.info/DISCOPOLOMUSIC.png" group-title="PL| MUZYKA",Disco Polo Music
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3206
+#EXTINF:-1 tvg-id="voxmusic.pl" tvg-name="VOX Music TV HD" tvg-logo="http://logo.ottcst.info/VOXMUSICTV.png" group-title="PL| MUZYKA",VOX Music TV HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3224
+#EXTINF:-1 tvg-id="eskatvextra.pl" tvg-name="Eska TV Extra HD" tvg-logo="http://logo.ottcst.info/ESKATVEXTRA.png" group-title="PL| MUZYKA",Eska TV Extra HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3222
+#EXTINF:-1 tvg-id="Eska Rock TV" tvg-name="Eska Rock HD" tvg-logo="http://logo.ottcst.info/ESKAROCKTV.png" group-title="PL| MUZYKA",Eska Rock HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3223
+#EXTINF:-1 tvg-id="eskatvextra.pl" tvg-name="Eska TV HD" tvg-logo="http://logo.ottcst.info/ESKATV.png" group-title="PL| MUZYKA",Eska TV HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3159
+#EXTINF:-1 tvg-id="polotv.pl" tvg-name="Polo TV" tvg-logo="http://logo.ottcst.info/POLOTV.png" group-title="PL| MUZYKA",Polo TV
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3243
+#EXTINF:-1 tvg-id="tvokazje.pl" tvg-name="TV Okazje" tvg-logo="https://docdog.top/logo/countries/poland/" group-title="PL| OGOLNE",TV Okazje
+http://neorcqds.top:8080/681763831304382/53ca6d19044a/60951
+#EXTINF:-1 tvg-id="mango.pl" tvg-name="Mango" tvg-logo="https://www.mango.pl/img/logo-1736844694.webp" group-title="EU| POLSKA VIPʳᵃʷ",Mango
+https://lb2-e3-22.pluscdn.pl/ch/1580235/3496/hls/a149fc4b/masterlist.m3u8
+#EXTINF:-1 tvg-id="polsatsport1.pl" tvg-name="Polsat Sport 1" tvg-logo="http://logo.ottcst.info/POLSATSPORTHD.png" group-title="PL| SPORT",Polsat Sport 1
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3185
+#EXTINF:-1 tvg-id="polsatsport2.pl" tvg-name="Polsat Sport 2" tvg-logo="http://logo.ottcst.info/POLSATSPORTEXTRAHD.png" group-title="PL| SPORT",Polsat Sport 2
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3195
+#EXTINF:-1 tvg-id="polsatsport3.pl" tvg-name="Polsat Sport 3" tvg-logo="http://logo.ottcst.info/POLSATSPORTNEWS.png" group-title="PL| SPORT",Polsat Sport 3
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3168
+#EXTINF:-1 tvg-id="polsatsportfight.pl" tvg-name="Polsat Sport Fight HD" tvg-logo="http://logo.ottcst.info/POLSATSPORTIGHTHD.png" group-title="PL| SPORT",Polsat Sport Fight HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3194
+#EXTINF:-1 tvg-id="polsatgames.pl" tvg-name="Polsat Games HD" tvg-logo="http://logo.ottcst.info/POLSATGAMES.png" group-title="PL| DZIECI",Polsat Games HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3257
+#EXTINF:-1 tvg-id="eurosport1.pl" tvg-name="Eurosport 1 HD" tvg-logo="http://logo.ottcst.info/EUROSPORT1.png" group-title="PL| EUROSPORT",Eurosport 1 HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3187
+#EXTINF:-1 tvg-id="eurosport2.pl" tvg-name="Eurosport 2 HD" tvg-logo="http://logo.ottcst.info/EUROSPORT2.png" group-title="PL| EUROSPORT",Eurosport 2 HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3186
+#EXTINF:-1 tvg-id="eurosport1.pl" tvg-name="Eurosport 3 HD" tvg-logo="http://logo.ottcst.info/EUROSPORT1.png" group-title="PL| EUROSPORT",Eurosport 3 HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3187
+#EXTINF:-1 tvg-id="eurosport2.pl" tvg-name="Eurosport 4 HD" tvg-logo="http://logo.ottcst.info/EUROSPORT2.png" group-title="PL| EUROSPORT",Eurosport 4 HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3186
+#EXTINF:-1 tvg-id="tvpsport.pl" tvg-name="TVP Sport HD" tvg-logo="http://logo.ottcst.info/TVPSPORT.png" group-title="PL| SPORT",TVP Sport HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3169
+#EXTINF:-1 tvg-id="polsatsportpremium1.pl" tvg-name="Polsat Sport Premium 1" tvg-logo="http://logo.ottcst.info/POLSATSPORTPREM1.png" group-title="PL| SPORT",Polsat Sport Premium 1
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3183
+#EXTINF:-1 tvg-id="polsatsportpremium2.pl" tvg-name="Polsat Sport Premium 2" tvg-logo="http://logo.ottcst.info/POLSATSPORTPREM2.png" group-title="PL| SPORT",Polsat Sport Premium 2
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3182
+#EXTINF:-1 tvg-id="polsatsportpremium3ppv.pl" tvg-name="Polsat Sport Extra 1" tvg-logo="http://logo.ottcst.info/POLSATSPORTPREM3.png" group-title="PL| SPORT",Polsat Sport Extra 1
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3181
+#EXTINF:-1 tvg-id="polsatsportpremium4ppv.pl" tvg-name="Polsat Sport Extra 2" tvg-logo="http://logo.ottcst.info/POLSATSPORTPREM3.png" group-title="PL| SPORT",Polsat Sport Extra 2
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3180
+#EXTINF:-1 tvg-id="polsatsportpremium5ppv.pl" tvg-name="Polsat Sport Extra 3" tvg-logo="http://logo.ottcst.info/POLSATSPORTPREM5.png" group-title="PL| SPORT",Polsat Sport Extra 3
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3179
+#EXTINF:-1 tvg-id="Polsat Sport Premium 6" tvg-name="Polsat Sport Extra 4" tvg-logo="http://logo.ottcst.info/POLSATSPORTPREM6.png" group-title="PL| SPORT",Polsat Sport Extra 4
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3178
+#EXTINF:-1 tvg-id="Eleven Sports 1" tvg-name="Eleven Sports 1" tvg-logo="https://docdog.top/logo/countries/poland/ELEVEN_SPORTS_1.png" group-title="PL | SPORT",Eleven Sports 1
+http://neorcqds.top:8080/681763831304382/53ca6d19044a/10152
+#EXTINF:-1 tvg-id="elevensports2.pl" tvg-name="Eleven Sports 2" tvg-logo="http://logo.ottcst.info/ELEVENSPORTS2.png" group-title="PL| ELEVEN ONLINE",Eleven Sports 2
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3176
+#EXTINF:-1 tvg-id="elevensports3.pl" tvg-name="Eleven Sports 3" tvg-logo="http://logo.ottcst.info/ELEVENSPORTS3.png" group-title="PL| ELEVEN ONLINE",Eleven Sports 3
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3175
+#EXTINF:-1 tvg-id="elevensportsports4.pl" tvg-name="Eleven Sports 4" tvg-logo="http://logo.ottcst.info/ELEVENSPORTS4.png" group-title="PL| ELEVEN ONLINE",Eleven Sports 4
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3174
+#EXTINF:-1 tvg-id="elevensports1.pl" tvg-name="Eleven Sports 1 4K" tvg-logo="http://logo.ottcst.info/ELEVENSPORTS.png" group-title="PL| ELEVEN ONLINE",Eleven Sports 1 4K
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3177
+#EXTINF:-1 tvg-id="PPV Stream" tvg-name="PPV HD" tvg-logo="http://logo.ottcst.info/PPV.png" group-title="PL| EVENTS VIP",PPV HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/464129
+#EXTINF:-1 tvg-id="extremesports.pl" tvg-name="Extreme Sports HD" tvg-logo="http://logo.ottcst.info/EXTREMESPORTSHD.png" group-title="PL| SPORT",Extreme Sports HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3184
+#EXTINF:-1 tvg-id="fightbox.pl" tvg-name="Fightbox HD" tvg-logo="http://logo.ottcst.info/FIGHTBOXHD.png" group-title="PL| SPORT",Fightbox HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3172
+#EXTINF:-1 tvg-id="motowizja.pl" tvg-name="Motowizja HD" tvg-logo="http://logo.ottcst.info/MOTOWIZJATVHD.png" group-title="PL| OGOLNE",Motowizja HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3283
+#EXTINF:-1 tvg-id="golfchannel.pl" tvg-name="Golf Zone" tvg-logo="http://logo.ottcst.info/GOLFCHANNEL.png" group-title="PL| SPORT",Golf Zone
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3173
+#EXTINF:-1 tvg-id="polsatfilm.pl" tvg-name="|PL| Polsat Film HD" tvg-logo="http://logo.ottcst.info/POLSATFILMHD.png" group-title="PL| OGOLNE",|PL| Polsat Film HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3230
+#EXTINF:-1 tvg-id="polsatseriale.pl" tvg-name="Polsat Seriale HD" tvg-logo="http://logo.ottcst.info/POLSATSERIALE.png" group-title="PL| OGOLNE",Polsat Seriale HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3300
+#EXTINF:-1 tvg-id="cipolsat.pl" tvg-name="CI Polsat HD" tvg-logo="http://logo.ottcst.info/CIPOLSATHD.png" group-title="PL| DOKUMENTALNE",CI Polsat HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3217
+#EXTINF:-1 tvg-id="Polsat Film 2" tvg-name="Polsat Film 2 HD" tvg-logo="" group-title="EU| POLSKA VIPʳᵃʷ",Polsat Film 2 HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/1594466
+#EXTINF:-1 tvg-id="comedycentral.pl" tvg-name="Polsat Comedy Central Extra" tvg-logo="http://logo.ottcst.info/COMEDYCENTRALEXTRA.png" group-title="PL| FILMOWE",Polsat Comedy Central Extra
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/280183
+#EXTINF:-1 tvg-id="tvnfabula.pl" tvg-name="TVN Fabula HD" tvg-logo="http://logo.ottcst.info/TVNFABULA.png" group-title="PL| OGOLNE",TVN Fabula HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3293
+#EXTINF:-1 tvg-id="cinemax.pl" tvg-name="Cinemax HD" tvg-logo="http://logo.ottcst.info/CINEMAXHD.png" group-title="PL| FILMOWE",Cinemax HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3322
+#EXTINF:-1 tvg-id="cinemax2.pl" tvg-name="Cinemax 2 HD" tvg-logo="http://logo.ottcst.info/CINEMAX2.png" group-title="PL| FILMOWE",Cinemax 2 HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3321
+#EXTINF:-1 tvg-id="tvpseriale.pl" tvg-name="TVP Seriale" tvg-logo="http://logo.ottcst.info/TVPSERIALE.png" group-title="PL| OGOLNE",TVP Seriale
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3302
+#EXTINF:-1 tvg-id="paramount.pl" tvg-name="Paramount Network Polska" tvg-logo="http://logo.ottcst.info/PARAMOUNTCHANNEL.png" group-title="PL| FILMOWE",Paramount Network Polska
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3297
+#EXTINF:-1 tvg-id="kinopolska.pl" tvg-name="Kino Polska" tvg-logo="http://logo.ottcst.info/KINOPOLSKA.png" group-title="PL| FILMOWE",Kino Polska
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/68563
+#EXTINF:-1 tvg-id="kinotv.pl" tvg-name="FILMBOX+ One" tvg-logo="http://logo.ottcst.info/KINOTVHD.png" group-title="PL| FILMOWE",FILMBOX+ One
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3229
+#EXTINF:-1 tvg-id="warnertv.pl" tvg-name="Warner TV" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/WarnerTV_France_2021.svg/60px-WarnerTV_France_2021.svg.png" group-title="PL| FILMOWE",Warner TV
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3231
+#EXTINF:-1 tvg-id="axn.pl" tvg-name="AXN HD" tvg-logo="http://logo.ottcst.info/AXN.png" group-title="PL| FILMOWE",AXN HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3310
+#EXTINF:-1 tvg-id="axnblack.pl" tvg-name="AXN Black" tvg-logo="http://logo.ottcst.info/AXNBLACK.png" group-title="PL| FILMOWE",AXN Black
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3307
+#EXTINF:-1 tvg-id="axnwhite.pl" tvg-name="AXN White" tvg-logo="http://logo.ottcst.info/AXNWHITE.png" group-title="PL| FILMOWE",AXN White
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3308
+#EXTINF:-1 tvg-id="axnspin.pl" tvg-name="AXN Spin HD" tvg-logo="http://logo.ottcst.info/AXNSPINHD.png" group-title="PL| FILMOWE",AXN Spin HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3306
+#EXTINF:-1 tvg-id="bbcfirst.pl" tvg-name="BBC FIRST" tvg-logo="http://logo.ottcst.info/BBCFIRSTHD.png" group-title="PL| OGOLNE",BBC FIRST
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3273
+#EXTINF:-1 tvg-id="amc.pl" tvg-name="AMC" tvg-logo="http://logo.ottcst.info/AMC.png" group-title="PL| OGOLNE",AMC
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3296
+#EXTINF:-1 tvg-id="13ulica.pl" tvg-name="13 Ulica HD" tvg-logo="http://logo.ottcst.info/13ULICA.png" group-title="PL| OGOLNE",13 Ulica HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3304
+#EXTINF:-1 tvg-id="scifi.pl" tvg-name="SciFi HD" tvg-logo="http://logo.ottcst.info/SCIFI.png" group-title="PL| OGOLNE",SciFi HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3305
+#EXTINF:-1 tvg-id="stopklatka.pl" tvg-name="Stopklatka" tvg-logo="http://logo.ottcst.info/STOPKLATKATV.png" group-title="PL| FILMOWE",Stopklatka
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/1594385
+#EXTINF:-1 tvg-id="alekino.pl" tvg-name="Ale Kino+ HD" tvg-logo="http://logo.ottcst.info/ALEKINO.png" group-title="PL| OGOLNE",Ale Kino+ HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3248
+#EXTINF:-1 tvg-id="Polsat Reality" tvg-name="Polsat Reality HD" tvg-logo="" group-title="PL| OGOLNE",Polsat Reality HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/1593306
+#EXTINF:-1 tvg-id="Viasat True Crime" tvg-name="Viasat True Crime" tvg-logo="" group-title="PL| DOKUMENTALNE",Viasat True Crime
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/1130638
+#EXTINF:-1 tvg-id="comedycentral.pl" tvg-name="Comedy Central HD" tvg-logo="http://logo.ottcst.info/COMEDYCENTRAL.png" group-title="PL| OGOLNE",Comedy Central HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3299
+#EXTINF:-1 tvg-id="comedycentral.pl" tvg-name="Polsat Comedy Central Extra" tvg-logo="http://logo.ottcst.info/COMEDYCENTRALEXTRA.png" group-title="PL| FILMOWE",Polsat Comedy Central Extra
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/280183
+#EXTINF:-1 tvg-id="fox.pl" tvg-name="FX HD" tvg-logo="http://logo.ottcst.info/FOXHD.png" group-title="PL| FILMOWE",FX HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3312
+#EXTINF:-1 tvg-id="foxcomedy.pl" tvg-name="Fx Comedy HD" tvg-logo="http://logo.ottcst.info/FOXCOMEDY.png" group-title="PL| FILMOWE",Fx Comedy HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3311
+#EXTINF:-1 tvg-id="Polsat Film 2" tvg-name="Polsat Film 2 HD" tvg-logo="" group-title="EU| POLSKA VIPʳᵃʷ",Polsat Film 2 HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/1594466
+#EXTINF:-1 tvg-id="epicdramahd.pl" tvg-name="Viasat Epic Drama" tvg-logo="http://logo.ottcst.info/EPICDRAMAHD.png" group-title="PL| OGOLNE",Viasat Epic Drama
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3232
+#EXTINF:-1 tvg-id="sundancetv.pl" tvg-name="FilmMania" tvg-logo="http://logo.ottcst.info/SUNDANCEHD.png" group-title="PL| OGOLNE",FilmMania
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3239
+#EXTINF:-1 tvg-id="romancetv.pl" tvg-name="Romance TV HD" tvg-logo="http://logo.ottcst.info/ROMANCETV.png" group-title="PL| OGOLNE",Romance TV HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3278
+#EXTINF:-1 tvg-id="novela.pl" tvg-name="Novela TV" tvg-logo="http://logo.ottcst.info/NOVELATV.png" group-title="PL| OGOLNE",Novela TV
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3240
+#EXTINF:-1 tvg-id="novelasplus.pl" tvg-name="Novelas+ HD" tvg-logo="http://logo.ottcst.info/NOVELAS.png" group-title="PL| FILMOWE",Novelas+ HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/243955
+#EXTINF:-1 tvg-id="hbo.pl" tvg-name="HBO HD" tvg-logo="http://logo.ottcst.info/HBOHD.png" group-title="PL| FILMOWE",HBO HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3320
+#EXTINF:-1 tvg-id="hbo2.pl" tvg-name="HBO 2 HD" tvg-logo="http://logo.ottcst.info/HBO2.png" group-title="PL| FILMOWE",HBO 2 HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3319
+#EXTINF:-1 tvg-id="hbo3.pl" tvg-name="HBO 3 HD" tvg-logo="http://logo.ottcst.info/HBO3.png" group-title="PL| FILMOWE",HBO 3 HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3318
+#EXTINF:-1 tvg-id="cinemax.pl" tvg-name="Cinemax HD" tvg-logo="http://logo.ottcst.info/CINEMAXHD.png" group-title="PL| FILMOWE",Cinemax HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3322
+#EXTINF:-1 tvg-id="cinemax2.pl" tvg-name="Cinemax 2 HD" tvg-logo="http://logo.ottcst.info/CINEMAX2.png" group-title="PL| FILMOWE",Cinemax 2 HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3321
+#EXTINF:-1 tvg-id="Skyshowtime 1" tvg-name="SkyShowtime 1" tvg-logo="" group-title="PL| FILMOWE",SkyShowtime 1
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/1593304
+#EXTINF:-1 tvg-id="Skyshowtime 2" tvg-name="SkyShowtime 2" tvg-logo="" group-title="PL| FILMOWE",SkyShowtime 2
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/1593303
+#EXTINF:-1 tvg-id="filmboxpremium.pl" tvg-name="FILMBOX+ Hits" tvg-logo="http://logo.ottcst.info/FILMBOXPREMIUM.png" group-title="PL| FILMOWE",FILMBOX+ Hits
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3326
+#EXTINF:-1 tvg-id="filmboxarthouse.pl" tvg-name="FILMBOX+ Comedy" tvg-logo="http://logo.ottcst.info/FILMBOXFAMILY.png" group-title="PL| FILMOWE",FILMBOX+ Comedy
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3324
+#EXTINF:-1 tvg-id="filmboxarthouse.pl" tvg-name="FILMBOX+ Festival" tvg-logo="http://logo.ottcst.info/FILMBOXARTHOUSE.png" group-title="EU| POLSKA VIPʳᵃʷ",FILMBOX+ Festival
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/1594431
+#EXTINF:-1 tvg-id="filmboxaction.pl" tvg-name="FILMBOX+ Action" tvg-logo="http://logo.ottcst.info/FILMBOXACTION.png" group-title="PL| FILMOWE",FILMBOX+ Action
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3325
+#EXTINF:-1 tvg-id="filmboxextra.pl" tvg-name="FILMBOX+ Emotion" tvg-logo="http://logo.ottcst.info/FILMBOXEXTRA.png" group-title="PL| FILMOWE",FILMBOX+ Emotion
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3327
+#EXTINF:-1 tvg-id="VOD 205" tvg-name="VOD 205" tvg-logo="http://logo.ottcst.info/VOD205.png" group-title="PL| FILMOWE",VOD 205
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3317
+#EXTINF:-1 tvg-id="VOD 206" tvg-name="VOD 206" tvg-logo="http://logo.ottcst.info/VOD206.png" group-title="PL| FILMOWE",VOD 206
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3316
+#EXTINF:-1 tvg-id="VOD 207" tvg-name="VOD 207" tvg-logo="http://logo.ottcst.info/VOD207.png" group-title="PL| FILMOWE",VOD 207
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3315
+#EXTINF:-1 tvg-id="VOD 208" tvg-name="VOD 208" tvg-logo="http://logo.ottcst.info/VOD208.png" group-title="PL| FILMOWE",VOD 208
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3314
+#EXTINF:-1 tvg-id="nickelodeon.pl" tvg-name="Nickelodeon" tvg-logo="http://logo.ottcst.info/NICKELODEON.png" group-title="PL| DZIECI",Nickelodeon
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3262
+#EXTINF:-1 tvg-id="nickjr.pl" tvg-name="Nick Jr" tvg-logo="http://logo.ottcst.info/NICKJR.png" group-title="PL| DZIECI",Nick Jr
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3263
+#EXTINF:-1 tvg-id="nicktoons.pl" tvg-name="Nicktoons HD" tvg-logo="http://logo.ottcst.info/NICKTOONS.png" group-title="PL| DZIECI",Nicktoons HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3261
+#EXTINF:-1 tvg-id="teennick.pl" tvg-name="TeenNick" tvg-logo="http://logo.ottcst.info/TEENNICK.png" group-title="PL| DZIECI",TeenNick
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/500995
+#EXTINF:-1 tvg-id="BBC CBeebies" tvg-name="BBC CBeebies" tvg-logo="http://logo.ottcst.info/BBCCBEEBIES.png" group-title="PL| DZIECI",BBC CBeebies
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3258
+#EXTINF:-1 tvg-id="tvpabc.pl" tvg-name="TVP ABC" tvg-logo="http://logo.ottcst.info/TVPABC.png" group-title="PL| DZIECI",TVP ABC
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3246
+#EXTINF:-1 tvg-id="jimjam.pl" tvg-name="Polsat Jim Jam" tvg-logo="http://logo.ottcst.info/JIMJAM.png" group-title="PL| DZIECI",Polsat Jim Jam
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3269
+#EXTINF:-1 tvg-id="minimini.pl" tvg-name="MiniMini+ HD" tvg-logo="http://logo.ottcst.info/MINIMINI.png" group-title="PL| DZIECI",MiniMini+ HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3259
+#EXTINF:-1 tvg-id="teletoon.pl" tvg-name="TeleTOON+ HD" tvg-logo="http://logo.ottcst.info/TELETOONHD.png" group-title="PL| DZIECI",TeleTOON+ HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3260
+#EXTINF:-1 tvg-id="polsatrodzina.pl" tvg-name="Polsat Rodzina HD" tvg-logo="http://logo.ottcst.info/POLSATRODZINA.png" group-title="PL| OGOLNE",Polsat Rodzina HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3336
+#EXTINF:-1 tvg-id="cartoonnetwork.pl" tvg-name="Cartoon Network HD" tvg-logo="http://logo.ottcst.info/CARTOONNETWORK.png" group-title="PL| DZIECI",Cartoon Network HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3267
+#EXTINF:-1 tvg-id="CARTOONITO" tvg-name="Cartoonito" tvg-logo="http://logo.ottcst.info/CARTOONITO.png" group-title="EU| POLSKA VIPʳᵃʷ",Cartoonito
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/1594321
+#EXTINF:-1 tvg-id="davincilearning.pl" tvg-name="Da Vinci" tvg-logo="http://logo.ottcst.info/DAVINCILEARNING.png" group-title="EU| POLSKA VIPʳᵃʷ",Da Vinci
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/1594350
+#EXTINF:-1 tvg-id="disneychannel.pl" tvg-name="Disney Channel HD" tvg-logo="http://logo.ottcst.info/DISNEYCH.png" group-title="PL| DZIECI",Disney Channel HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3264
+#EXTINF:-1 tvg-id="disneyjunior.pl" tvg-name="Disney Junior" tvg-logo="http://logo.ottcst.info/DISNEYJR.png" group-title="PL| DZIECI",Disney Junior
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3265
+#EXTINF:-1 tvg-id="disneychannel.pl" tvg-name="Disney XD" tvg-logo="http://logo.ottcst.info/DISNEYXD.png" group-title="PL| DZIECI",Disney XD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3266
+#EXTINF:-1 tvg-id="4funkids.pl" tvg-name="4Fun Kids" tvg-logo="http://logo.ottcst.info/4FUNKIDS.png" group-title="EU| POLSKA VIPʳᵃʷ",4Fun Kids
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/1594341
+#EXTINF:-1 tvg-id="polsatdoku.pl" tvg-name="Polsat Doku HD" tvg-logo="http://logo.ottcst.info/POLSATDOKUHD.png" group-title="PL| DOKUMENTALNE",Polsat Doku HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3211
+#EXTINF:-1 tvg-id="polsatviasathist.pl" tvg-name="Polsat Viasat History HD" tvg-logo="http://logo.ottcst.info/POLSATVIASATHISTORY.png" group-title="PL| DOKUMENTALNE",Polsat Viasat History HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3200
+#EXTINF:-1 tvg-id="polsatviasatexpl.pl" tvg-name="Polsat Viasat Explore HD" tvg-logo="http://logo.ottcst.info/POLSATVIASATEXPLORE.png" group-title="PL| DOKUMENTALNE",Polsat Viasat Explore HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3203
+#EXTINF:-1 tvg-id="polsatviasatnature.pl" tvg-name="Polsat Viasat Nature HD" tvg-logo="http://logo.ottcst.info/POLSATVIASATNATURE.png" group-title="PL| DOKUMENTALNE",Polsat Viasat Nature HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3199
+#EXTINF:-1 tvg-id="fokustv.pl" tvg-name="Fokus TV HD" tvg-logo="http://logo.ottcst.info/FOKUSTV.png" group-title="PL| OGOLNE",Fokus TV HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3285
+#EXTINF:-1 tvg-id="planete.pl" tvg-name="Planete+ HD" tvg-logo="http://logo.ottcst.info/PLANETEHD.png" group-title="PL| DOKUMENTALNE",Planete+ HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3218
+#EXTINF:-1 tvg-id="Polsat X" tvg-name="Polsat X HD" tvg-logo="" group-title="PL| OGOLNE",Polsat X HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/1593307
+#EXTINF:-1 tvg-id="bbcbrit.pl" tvg-name="BBC Brit HD" tvg-logo="http://logo.ottcst.info/BBCBRIT.png" group-title="PL| OGOLNE",BBC Brit HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3275
+#EXTINF:-1 tvg-id="history2.pl" tvg-name="History 2 HD" tvg-logo="http://logo.ottcst.info/HISTORY2.png" group-title="PL| DOKUMENTALNE",History 2 HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3212
+#EXTINF:-1 tvg-id="history.pl" tvg-name="History HD" tvg-logo="http://logo.ottcst.info/HISTORY.png" group-title="PL| DOKUMENTALNE",History HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3216
+#EXTINF:-1 tvg-id="discovery.pl" tvg-name="Discovery HD" tvg-logo="http://logo.ottcst.info/Discovery.png" group-title="EU| POLSKA VIPʳᵃʷ",Discovery HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/1594359
+#EXTINF:-1 tvg-id="discoveryscience.pl" tvg-name="Discovery Science HD" tvg-logo="http://logo.ottcst.info/DISCOVERYSCIENCE.png" group-title="PL| DOKUMENTALNE",Discovery Science HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3210
+#EXTINF:-1 tvg-id="DTX" tvg-name=DTX HD" tvg-logo="http://logo.ottcst.info/DTX.png" group-title="PL| OGOLNE",DTX HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3287
+#EXTINF:-1 tvg-id="discoverylife.pl" tvg-name="Discovery Life HD" tvg-logo="http://logo.ottcst.info/DISCOVERYLIFEHD.png" group-title="PL| DOKUMENTALNE",Discovery Life HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3208
+#EXTINF:-1 tvg-id="investigationdiscovery.pl" tvg-name="ID HD" tvg-logo="http://logo.ottcst.info/IDHD.png" group-title="PL| DOKUMENTALNE",ID HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3215
+#EXTINF:-1 tvg-id="discoveryhistoria.pl" tvg-name="Discovery Historia" tvg-logo="http://logo.ottcst.info/DISCOVERYHISTORIA.png" group-title="PL| DOKUMENTALNE",Discovery Historia
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3207
+#EXTINF:-1 tvg-id="Viasat True Crime" tvg-name="Viasat True Crime" tvg-logo="" group-title="PL| DOKUMENTALNE",Viasat True Crime
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/1130638
+#EXTINF:-1 tvg-id="tvphistoria.pl" tvg-name="TVP Historia" tvg-logo="http://logo.ottcst.info/TVPHISTORIA.png" group-title="PL| DOKUMENTALNE",TVP Historia
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/1594377
+#EXTINF:-1 tvg-id="animalplanet.pl" tvg-name="Animal Planet HD" tvg-logo="http://logo.ottcst.info/ANIMALPLANET.png" group-title="PL| DOKUMENTALNE",Animal Planet HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3219
+#EXTINF:-1 tvg-id="travelchannel.pl" tvg-name="Travel HD" tvg-logo="http://logo.ottcst.info/TRAVELCHANNEL.png" group-title="PL| OGOLNE",Travel HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3294
+#EXTINF:-1 tvg-id="bbcearth.pl" tvg-name="BBC Earth HD" tvg-logo="http://logo.ottcst.info/BBCEARTH.png" group-title="PL| DOKUMENTALNE",BBC Earth HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3213
+#EXTINF:-1 tvg-id="natgeo.pl" tvg-name="National Geographic HD" tvg-logo="http://logo.ottcst.info/NATGEO.png" group-title="PL| DOKUMENTALNE",National Geographic HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3198
+#EXTINF:-1 tvg-id="natgeowild.pl" tvg-name="National Geographic Wild HD" tvg-logo="http://logo.ottcst.info/NATGEOWILD.png" group-title="PL| DOKUMENTALNE",National Geographic Wild HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3202
+#EXTINF:-1 tvg-id="natgeopeople.pl" tvg-name="Nat Geo People HD" tvg-logo="http://logo.ottcst.info/NATGEOPEOPLE.png" group-title="PL| DOKUMENTALNE",Nat Geo People HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3220
+#EXTINF:-1 tvg-id="waterplanet.pl" tvg-name="Water Planet" tvg-logo="http://logo.ottcst.info/WATERPLANET.png" group-title="PL| DOKUMENTALNE",Water Planet
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3201
+#EXTINF:-1 tvg-id="Love Nature 4K" tvg-name="Love Nature 4K" tvg-logo="http://logo.ottcst.info/LOVENATURE.png" group-title="EU| POLSKA VIPʳᵃʷ",Love Nature 4K
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/1594376
+#EXTINF:-1 tvg-id="Travelxp 4K" tvg-name="Travelxp 4K" tvg-logo="http://logo.ottcst.info/TRAVELXPHD.png" group-title="EU| POLSKA VIPʳᵃʷ",Travelxp 4K
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/1594375
+#EXTINF:-1 tvg-id="polsatcafe.pl" tvg-name="Polsat Cafe HD" tvg-logo="http://logo.ottcst.info/POLSATCAFE.png" group-title="PL| OGOLNE",Polsat Cafe HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3245
+#EXTINF:-1 tvg-id="Polsat Reality" tvg-name="Polsat Reality HD" tvg-logo="" group-title="PL| OGOLNE",Polsat Reality HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/1593306
+#EXTINF:-1 tvg-id="tvnstyle.pl" tvg-name="TVN Style HD" tvg-logo="http://logo.ottcst.info/TVNSTYLEHD.png" group-title="PL| OGOLNE",TVN Style HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3238
+#EXTINF:-1 tvg-id="tlc.pl" tvg-name="TLC HD" tvg-logo="http://logo.ottcst.info/TLC.png" group-title="PL| OGOLNE",TLC HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3298
+#EXTINF:-1 tvg-id="hgtv.pl" tvg-name="HGTV HD" tvg-logo="http://logo.ottcst.info/HGTV.png" group-title="PL| OGOLNE",HGTV HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3236
+#EXTINF:-1 tvg-id="foodnetwork.pl" tvg-name="Food Network" tvg-logo="http://logo.ottcst.info/FOODNETWORK.png" group-title="PL| OGOLNE",Food Network
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3289
+#EXTINF:-1 tvg-id="canalpluskuchina.pl" tvg-name="|PL| Canal+ Kuchnia HD" tvg-logo="http://logo.ottcst.info/CANALKUCHINIA.png" group-title="PL| FILMOWE",|PL| CANAL + KUCHINIA HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/182407
+#EXTINF:-1 tvg-id="bbclifestyle.pl" tvg-name="BBC Lifestyle HD" tvg-logo="http://logo.ottcst.info/BBCLIFESTYLE.png" group-title="PL| OGOLNE",BBC Lifestyle HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3274
+#EXTINF:-1 tvg-id="eentertainment.pl" tvg-name="E! Entertainment" tvg-logo="http://logo.ottcst.info/E.png" group-title="PL| OGOLNE",E! Entertainment
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3303
+#EXTINF:-1 tvg-id="domo.pl" tvg-name="Canal+ Domo HD" tvg-logo="http://logo.ottcst.info/CANALDOMO.png" group-title="PL| OGOLNE",Canal+ Domo HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3288
+#EXTINF:-1 tvg-id="polsatplay.pl" tvg-name="Polsat Play HD" tvg-logo="http://logo.ottcst.info/POLSATPLAY.png" group-title="PL| OGOLNE",Polsat Play HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3244
+#EXTINF:-1 tvg-id="tvnturbo.pl" tvg-name="TVN Turbo HD" tvg-logo="http://logo.ottcst.info/TVNTURBO.png" group-title="PL| OGOLNE",TVN Turbo HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3292
+#EXTINF:-1 tvg-id="mtvpolska.pl" tvg-name="MTV Polska HD" tvg-logo="http://logo.ottcst.info/MTVPOLSKAHD.png" group-title="PL| MUZYKA",MTV Polska HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3250
+#EXTINF:-1 tvg-id="tvokazje.pl" tvg-name="TV Okazje" tvg-logo="https://docdog.top/logo/countries/poland/" group-title="PL| OGOLNE",TV Okazje
+http://neorcqds.top:8080/681763831304382/53ca6d19044a/60951
+#EXTINF:-1 tvg-id="tvprozrywka.pl" tvg-name="TVP Rozrywka" tvg-logo="http://logo.ottcst.info/TVPROZRYWKA.png" group-title="PL| OGOLNE",TVP Rozrywka
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/1594402
+#EXTINF:-1 tvg-id="tvpkultura.pl" tvg-name="TVP Kultura" tvg-logo="http://logo.ottcst.info/TVPKULTURA.png" group-title="PL| OGOLNE",TVP Kultura
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3295
+#EXTINF:-1 tvg-id="InUltra" tvg-name="Inultra UHD" tvg-logo="http://logo.ottcst.info/INULTRA.png" group-title="PL| OGOLNE",Inultra UHD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/574439
+#EXTINF:-1 tvg-id="MYZEN.TV" tvg-name="MyZEN TV 4K" tvg-logo="http://logo.ottcst.info/MYZEN.png" group-title="EU| POLSKA VIPʳᵃʷ",MyZEN TV 4K
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/1594374
+#EXTINF:-1 tvg-id="Museum UHD" tvg-name="Museum TV 4K" tvg-logo="http://logo.ottcst.info/MUSEUMHD.png" group-title="EU| POLSKA VIPʳᵃʷ",Museum TV 4K
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/1594373
+#EXTINF:-1 tvg-id="eskatvextra.pl" tvg-name="Eska TV HD" tvg-logo="http://logo.ottcst.info/ESKATV.png" group-title="PL| MUZYKA",Eska TV HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3159
+#EXTINF:-1 tvg-id="polsatmusic.pl" tvg-name="Polsat Music HD" tvg-logo="http://logo.ottcst.info/POLSATMUSICHD.png" group-title="PL| MUZYKA",Polsat Music HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3225
+#EXTINF:-1 tvg-id="polotv.pl" tvg-name="Polo TV" tvg-logo="http://logo.ottcst.info/POLOTV.png" group-title="PL| MUZYKA",Polo TV
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3243
+#EXTINF:-1 tvg-id="discopolomusic.pl" tvg-name="Disco Polo Music" tvg-logo="http://logo.ottcst.info/DISCOPOLOMUSIC.png" group-title="PL| MUZYKA",Disco Polo Music
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3206
+#EXTINF:-1 tvg-id="voxmusic.pl" tvg-name="VOX Music TV HD" tvg-logo="http://logo.ottcst.info/VOXMUSICTV.png" group-title="PL| MUZYKA",VOX Music TV HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3224
+#EXTINF:-1 tvg-id="eskatvextra.pl" tvg-name="Eska TV Extra HD" tvg-logo="http://logo.ottcst.info/ESKATVEXTRA.png" group-title="PL| MUZYKA",Eska TV Extra HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3222
+#EXTINF:-1 tvg-id="Eska Rock TV" tvg-name="Eska Rock HD" tvg-logo="http://logo.ottcst.info/ESKAROCKTV.png" group-title="PL| MUZYKA",Eska Rock HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3223
+#EXTINF:-1 tvg-id="4funtv.pl" tvg-name="4Fun.TV" tvg-logo="http://logo.ottcst.info/4FUNTV.png" group-title="EU| POLSKA VIPʳᵃʷ",4Fun.TV
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/1594343
+#EXTINF:-1 tvg-id="4fundance.pl" tvg-name="4Fun Dance" tvg-logo="http://logo.ottcst.info/4FUNDANCE.png" group-title="EU| POLSKA VIPʳᵃʷ",4Fun Dance
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/1594342
+#EXTINF:-1 tvg-id="starstv.pl" tvg-name="STARS.TV" tvg-logo="http://logo.ottcst.info/STARSTV.png" group-title="PL| MUZYKA",STARS.TV
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3227
+#EXTINF:-1 tvg-id="Kino Polska Muzyka" tvg-name="Kino Polska Muzyka" tvg-logo="http://logo.ottcst.info/KINOPOLSKAMUZYKA.png" group-title="PL| MUZYKA",Kino Polska Muzyka
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3251
+#EXTINF:-1 tvg-id="4funkids.pl" tvg-name="4Fun Kids" tvg-logo="http://logo.ottcst.info/4FUNKIDS.png" group-title="EU| POLSKA VIPʳᵃʷ",4Fun Kids
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/1594341
+#EXTINF:-1 tvg-id="RadionorbaTV.it" tvg-name="Radionorba TV" tvg-logo="" group-title="EU| IT | ITALY",Radionorba TV
+https://stream12.xdevel.com/
+#EXTINF:-1 tvg-id="" tvg-name="102.5 HIT CH" tvg-logo="" group-title="IT | ITALY",!02.5 HIT CH
+http://neorcqds.top:8080/681763831304382/53ca6d19044a/62016
+#EXTINF:-1 tvg-id="starstv.pl" tvg-name="RMF FM" tvg-logo="" group-title="PL| RADIO",RMF FM
+http://195.150.20.4/rmf_fm
+#EXTINF:-1 tvg-id="starstv.pl" tvg-name="RMF Classic" tvg-logo="" group-title="PL| RADIO",RMF Classic
+http://195.150.20.4/rmf_classic
+#EXTINF:-1 tvg-id="starstv.pl" tvg-name="Jedynka - PR" tvg-logo="" group-title="PL| RADIO",Jedynka - PR
+http://stream3.polskieradio.pl:8900/listen.pls
+#EXTINF:-1 tvg-id="starstv.pl" tvg-name="Trójka - PR" tvg-logo="" group-title="PL| RADIO",Trójka - PR
+http://stream3.polskieradio.pl:8904/listen.pls
+#EXTINF:-1 tvg-id="starstv.pl" tvg-name="PR dla Zagranicy" tvg-logo="" group-title="PL| RADIO",PR dla Zagranicy
+http://mp3.polskieradio.pl:8908/listen.pls
+#EXTINF:-1 tvg-id="starstv.pl" tvg-name="RMF MAXX" tvg-logo="" group-title="PL| RADIO",RMF MAXX
+http://195.150.20.246/rmf_maxxx
+#EXTINF:-1 tvg-id="starstv.pl" tvg-name="Zlote Przeboje" tvg-logo="" group-title="PL| RADIO",Zlote Przeboje
+http://poznan5-6.radio.pionier.net.pl:8000/tuba9-1.mp3
+#EXTINF:-1 tvg-id="hbo.pl" tvg-name="HBO HD" tvg-logo="http://logo.ottcst.info/HBOHD.png" group-title="PL| FILMOWE",HBO HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3320
+#EXTINF:-1 tvg-id="hbo2.pl" tvg-name="HBO 2 HD" tvg-logo="http://logo.ottcst.info/HBO2.png" group-title="PL| FILMOWE",HBO 2 HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3319
+#EXTINF:-1 tvg-id="hbo3.pl" tvg-name="HBO 3 HD" tvg-logo="http://logo.ottcst.info/HBO3.png" group-title="PL| FILMOWE",HBO 3 HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3318
+#EXTINF:-1 tvg-id="cinemax.pl" tvg-name="Cinemax HD" tvg-logo="http://logo.ottcst.info/CINEMAXHD.png" group-title="PL| FILMOWE",Cinemax HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3322
+#EXTINF:-1 tvg-id="cinemax2.pl" tvg-name="Cinemax 2 HD" tvg-logo="http://logo.ottcst.info/CINEMAX2.png" group-title="PL| FILMOWE",Cinemax 2 HD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3321
+#EXTINF:-1 tvg-id="Skyshowtime 1" tvg-name="SkyShowtime 1" tvg-logo="" group-title="PL| FILMOWE",SkyShowtime 1
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/1593304
+#EXTINF:-1 tvg-id="Skyshowtime 2" tvg-name="SkyShowtime 2" tvg-logo="" group-title="PL| FILMOWE",SkyShowtime 2
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/1593303
+#EXTINF:-1 tvg-id="polsatsportpremium1.pl" tvg-name="Polsat Sport Premium 1" tvg-logo="http://logo.ottcst.info/POLSATSPORTPREM1.png" group-title="PL| SPORT",Polsat Sport Premium 1
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3183
+#EXTINF:-1 tvg-id="polsatsportpremium2.pl" tvg-name="Polsat Sport Premium 2" tvg-logo="http://logo.ottcst.info/POLSATSPORTPREM2.png" group-title="PL| SPORT",Polsat Sport Premium 2
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3182
+#EXTINF:-1 tvg-id="polsatsportpremium3ppv.pl" tvg-name="Polsat Sport Extra 1" tvg-logo="http://logo.ottcst.info/POLSATSPORTPREM3.png" group-title="PL| SPORT",Polsat Sport Extra 1
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3181
+#EXTINF:-1 tvg-id="polsatsportpremium4ppv.pl" tvg-name="Polsat Sport Extra 2" tvg-logo="http://logo.ottcst.info/POLSATSPORTPREM3.png" group-title="PL| SPORT",Polsat Sport Extra 2
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3180
+#EXTINF:-1 tvg-id="polsatsportpremium5ppv.pl" tvg-name="Polsat Sport Extra 3" tvg-logo="http://logo.ottcst.info/POLSATSPORTPREM5.png" group-title="PL| SPORT",Polsat Sport Extra 3
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3179
+#EXTINF:-1 tvg-id="Polsat Sport Premium 6" tvg-name="Polsat Sport Extra 4" tvg-logo="http://logo.ottcst.info/POLSATSPORTPREM6.png" group-title="PL| SPORT",Polsat Sport Extra 4
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3178
+#EXTINF:-1 tvg-id="Eleven Sports 1" tvg-name="Eleven Sports 1" tvg-logo="https://docdog.top/logo/countries/poland/ELEVEN_SPORTS_1.png" group-title="PL | SPORT",Eleven Sports 1
+http://neorcqds.top:8080/681763831304382/53ca6d19044a/10152
+#EXTINF:-1 tvg-id="elevensports2.pl" tvg-name="Eleven Sports 2" tvg-logo="http://logo.ottcst.info/ELEVENSPORTS2.png" group-title="PL| ELEVEN ONLINE",Eleven Sports 2
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3176
+#EXTINF:-1 tvg-id="elevensports3.pl" tvg-name="Eleven Sports 3" tvg-logo="http://logo.ottcst.info/ELEVENSPORTS3.png" group-title="PL| ELEVEN ONLINE",Eleven Sports 3
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3175
+#EXTINF:-1 tvg-id="elevensportsports4.pl" tvg-name="Eleven Sports 4" tvg-logo="http://logo.ottcst.info/ELEVENSPORTS4.png" group-title="PL| ELEVEN ONLINE",Eleven Sports 4
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3174
+#EXTINF:-1 tvg-id="elevensports1.pl" tvg-name="Eleven Sports 1 4K" tvg-logo="http://logo.ottcst.info/ELEVENSPORTS.png" group-title="PL| ELEVEN ONLINE",Eleven Sports 1 4K
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3177
+#EXTINF:-1 tvg-id="Love Nature 4K" tvg-name="Love Nature 4K" tvg-logo="http://logo.ottcst.info/LOVENATURE.png" group-title="EU| POLSKA VIPʳᵃʷ",Love Nature 4K
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/1594376
+#EXTINF:-1 tvg-id="Travelxp 4K" tvg-name="Travelxp 4K" tvg-logo="http://logo.ottcst.info/TRAVELXPHD.png" group-title="EU| POLSKA VIPʳᵃʷ",Travelxp 4K
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/1594375
+#EXTINF:-1 tvg-id="" tvg-name="HOTBIRD 4K1" tvg-logo="" group-title="USA | VIP-A",HOTBIRD 4K1
+http://neorcqds.top:8080/681763831304382/53ca6d19044a/71687
+#EXTINF:-1 tvg-id="InUltra" tvg-name="Inultra UHD" tvg-logo="http://logo.ottcst.info/INULTRA.png" group-title="PL| OGOLNE",Inultra UHD
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/574439
+#EXTINF:-1 tvg-id="MYZEN.TV" tvg-name="MyZEN TV 4K" tvg-logo="http://logo.ottcst.info/MYZEN.png" group-title="EU| POLSKA VIPʳᵃʷ",MyZEN TV 4K
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/1594374
+#EXTINF:-1 tvg-id="Museum UHD" tvg-name="Museum TV 4K" tvg-logo="http://logo.ottcst.info/MUSEUMHD.png" group-title="EU| POLSKA VIPʳᵃʷ",Museum TV 4K
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/1594373
+#EXTINF:-1 tvg-id="filmboxpremium.pl" tvg-name="FILMBOX+ Hits" tvg-logo="http://logo.ottcst.info/FILMBOXPREMIUM.png" group-title="PL| FILMOWE",FILMBOX+ Hits
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3326
+#EXTINF:-1 tvg-id="filmboxarthouse.pl" tvg-name="FILMBOX+ Comedy" tvg-logo="http://logo.ottcst.info/FILMBOXFAMILY.png" group-title="PL| FILMOWE",FILMBOX+ Comedy
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3324
+#EXTINF:-1 tvg-id="filmboxarthouse.pl" tvg-name="FILMBOX+ Festival" tvg-logo="http://logo.ottcst.info/FILMBOXARTHOUSE.png" group-title="EU| POLSKA VIPʳᵃʷ",FILMBOX+ Festival
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/1594431
+#EXTINF:-1 tvg-id="filmboxaction.pl" tvg-name="FILMBOX+ Action" tvg-logo="http://logo.ottcst.info/FILMBOXACTION.png" group-title="PL| FILMOWE",FILMBOX+ Action
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3325
+#EXTINF:-1 tvg-id="filmboxextra.pl" tvg-name="FILMBOX+ Emotion" tvg-logo="http://logo.ottcst.info/FILMBOXEXTRA.png" group-title="PL| FILMOWE",FILMBOX+ Emotion
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3327
+#EXTINF:-1 tvg-id="VOD 205" tvg-name="VOD 205" tvg-logo="http://logo.ottcst.info/VOD205.png" group-title="PL| FILMOWE",VOD 205
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3317
+#EXTINF:-1 tvg-id="VOD 206" tvg-name="VOD 206" tvg-logo="http://logo.ottcst.info/VOD206.png" group-title="PL| FILMOWE",VOD 206
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3316
+#EXTINF:-1 tvg-id="VOD 207" tvg-name="VOD 207" tvg-logo="http://logo.ottcst.info/VOD207.png" group-title="PL| FILMOWE",VOD 207
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3315
+#EXTINF:-1 tvg-id="VOD 208" tvg-name="VOD 208" tvg-logo="http://logo.ottcst.info/VOD208.png" group-title="PL| FILMOWE",VOD 208
+http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3314
+#EXTINF:-1 tvg-id="" tvg-name="Hustler HD" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX-VIP [ 18+ ]",Hustler HD
+http://neorcqds.top:8080/681763831304382/53ca6d19044a/73816
+#EXTINF:-1 tvg-id="" tvg-name="Red Light HD" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX-VIP [ 18+ ]",Red Light HD
+http://neorcqds.top:8080/681763831304382/53ca6d19044a/73886
+#EXTINF:-1 tvg-id="" tvg-name="Private TV" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX-VIP [ 18+ ]",Private TV
+http://185.63.254.139:8000/play/adult-private-tv/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Brazzers TV" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX-VIP [ 18+ ]",Brazzers TV
+http://88.212.7.11/live/test_brazzers_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Dorcel TV HD" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX-VIP [ 18+ ]",Dorcel TV HD
+http://neorcqds.top:8080/681763831304382/53ca6d19044a/73819
+#EXTINF:-1 tvg-id="" tvg-name="Blue Hustler" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX-VIP [ 18+ ]",Blue Hustler
+http://neorcqds.top:8080/681763831304382/53ca6d19044a/73817
 
 
 
