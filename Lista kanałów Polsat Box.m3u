@@ -48,7 +48,7 @@ http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3158
 http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/1
 #EXTINF:-1 tvg-id="tvn24bis.pl" tvg-name="TVN24 BiS HD" tvg-logo="http://logo.ottcst.info/TVN24BISHD.png" group-title="PL| INFORMACJA",TVN24 BiS HD
 http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3165
-#EXTINF:-1 tvg-id="polsatfilm.pl" tvg-name="|PL| Polsat Film HD" tvg-logo="http://logo.ottcst.info/POLSATFILMHD.png" group-title="PL| OGOLNE",|PL| Polsat Film HD
+#EXTINF:-1 tvg-id="polsatfilm.pl" tvg-name="Polsat Film HD" tvg-logo="http://logo.ottcst.info/POLSATFILMHD.png" group-title="PL| OGOLNE",Polsat Film HD
 http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3230
 #EXTINF:-1 tvg-id="tv4.pl" tvg-name="TV4 HD" tvg-logo="http://logo.ottcst.info/TV4HD.png" group-title="PL| OGOLNE",TV4 HD
 http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3349
@@ -148,7 +148,7 @@ http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/1594359
 http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3202
 #EXTINF:-1 tvg-id="discoveryscience.pl" tvg-name="Discovery Science HD" tvg-logo="http://logo.ottcst.info/DISCOVERYSCIENCE.png" group-title="PL| DOKUMENTALNE",Discovery Science HD
 http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3210
-#EXTINF:-1 tvg-id="DTX" tvg-name=DTX HD" tvg-logo="http://logo.ottcst.info/DTX.png" group-title="PL| OGOLNE",DTX HD
+#EXTINF:-1 tvg-id="DTX" tvg-name="DTX HD" tvg-logo="http://logo.ottcst.info/DTX.png" group-title="PL| OGOLNE",DTX HD
 http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3287
 #EXTINF:-1 tvg-id="discoveryhistoria.pl" tvg-name="Discovery Historia" tvg-logo="http://logo.ottcst.info/DISCOVERYHISTORIA.png" group-title="PL| DOKUMENTALNE",Discovery Historia
 http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3207
@@ -746,7 +746,7 @@ http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3298
 http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3236
 #EXTINF:-1 tvg-id="foodnetwork.pl" tvg-name="Food Network" tvg-logo="http://logo.ottcst.info/FOODNETWORK.png" group-title="PL| OGOLNE",Food Network
 http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3289
-#EXTINF:-1 tvg-id="canalpluskuchina.pl" tvg-name="|PL| Canal+ Kuchnia HD" tvg-logo="http://logo.ottcst.info/CANALKUCHINIA.png" group-title="PL| FILMOWE",|PL| CANAL + KUCHINIA HD
+#EXTINF:-1 tvg-id="canalpluskuchina.pl" tvg-name="Canal+ Kuchnia HD" tvg-logo="http://logo.ottcst.info/CANALKUCHINIA.png" group-title="PL| FILMOWE",Canal+ Kuchnia HD
 http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/182407
 #EXTINF:-1 tvg-id="bbclifestyle.pl" tvg-name="BBC Lifestyle HD" tvg-logo="http://logo.ottcst.info/BBCLIFESTYLE.png" group-title="PL| OGOLNE",BBC Lifestyle HD
 http://crystal.ottc.pro:80/xhuljanonebiu/RDPUPJGXA1/3274
